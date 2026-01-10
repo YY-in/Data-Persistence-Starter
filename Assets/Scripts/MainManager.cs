@@ -65,8 +65,7 @@ public class MainManager : MonoBehaviour
     void AddPoint(int point)
     {
         m_Points += point;
-        string playerName = GameDataManager.Instance.PlayerName;
-        ScoreText.text = $"{playerName}'s Score : {m_Points}";
+        ScoreText.text = $"Score : {m_Points}";
     }
 
     public void GameOver()
